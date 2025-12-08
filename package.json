@@ -1,0 +1,16 @@
+{
+  "name": "langchain-tools-assignment",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LangChain tools assignment with multiply and Bored API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@langchain/anthropic": "^1.2.3",
+    "@langchain/core": "^0.3.26",
+    "@langchain/openai": "^0.3.14",
+    "zod": "^3.23.8"
+  }
+}
